@@ -1,0 +1,4 @@
+DocNum;LineNum;ItemCode;Quantity;ShipDate;Price;Currency;WhsCode;SlpCode;OcrCode;Project
+1;0;A001;5;;100;;;;;
+1;1;A002;10;;1200;;;;;
+2;0;A003;12;;240;;;;;

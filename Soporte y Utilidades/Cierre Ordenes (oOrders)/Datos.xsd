@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Datos" targetNamespace="http://tempuri.org/Datos.xsd" xmlns:mstns="http://tempuri.org/Datos.xsd" xmlns="http://tempuri.org/Datos.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Datos" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Datos" msprop:Generator_UserDSName="Datos">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Tabla" msprop:Generator_TableClassName="TablaDataTable" msprop:Generator_TableVarName="tableTabla" msprop:Generator_TablePropName="Tabla" msprop:Generator_RowDeletingName="TablaRowDeleting" msprop:Generator_RowChangingName="TablaRowChanging" msprop:Generator_RowEvHandlerName="TablaRowChangeEventHandler" msprop:Generator_RowDeletedName="TablaRowDeleted" msprop:Generator_UserTableName="Tabla" msprop:Generator_RowChangedName="TablaRowChanged" msprop:Generator_RowEvArgName="TablaRowChangeEvent" msprop:Generator_RowClassName="TablaRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DOCNUM" msprop:Generator_ColumnVarNameInTable="columnDOCNUM" msprop:Generator_ColumnPropNameInRow="DOCNUM" msprop:Generator_ColumnPropNameInTable="DOCNUMColumn" msprop:Generator_UserColumnName="DOCNUM" type="xs:string" minOccurs="0" />
+              <xs:element name="DOCENTRY" msprop:Generator_ColumnVarNameInTable="columnDOCENTRY" msprop:Generator_ColumnPropNameInRow="DOCENTRY" msprop:Generator_ColumnPropNameInTable="DOCENTRYColumn" msprop:Generator_UserColumnName="DOCENTRY" type="xs:string" minOccurs="0" />
+              <xs:element name="DOCDATE" msprop:Generator_ColumnVarNameInTable="columnDOCDATE" msprop:Generator_ColumnPropNameInRow="DOCDATE" msprop:Generator_ColumnPropNameInTable="DOCDATEColumn" msprop:Generator_UserColumnName="DOCDATE" type="xs:string" minOccurs="0" />
+              <xs:element name="CARDCODE" msprop:Generator_ColumnVarNameInTable="columnCARDCODE" msprop:Generator_ColumnPropNameInRow="CARDCODE" msprop:Generator_ColumnPropNameInTable="CARDCODEColumn" msprop:Generator_UserColumnName="CARDCODE" type="xs:string" minOccurs="0" />
+              <xs:element name="CARDNAME" msprop:Generator_ColumnVarNameInTable="columnCARDNAME" msprop:Generator_ColumnPropNameInRow="CARDNAME" msprop:Generator_ColumnPropNameInTable="CARDNAMEColumn" msprop:Generator_UserColumnName="CARDNAME" type="xs:string" minOccurs="0" />
+              <xs:element name="DOCTOTAL" msprop:Generator_ColumnVarNameInTable="columnDOCTOTAL" msprop:Generator_ColumnPropNameInRow="DOCTOTAL" msprop:Generator_ColumnPropNameInTable="DOCTOTALColumn" msprop:Generator_UserColumnName="DOCTOTAL" type="xs:string" minOccurs="0" />
+              <xs:element name="MESES" msprop:Generator_ColumnVarNameInTable="columnMESES" msprop:Generator_ColumnPropNameInRow="MESES" msprop:Generator_ColumnPropNameInTable="MESESColumn" msprop:Generator_UserColumnName="MESES" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

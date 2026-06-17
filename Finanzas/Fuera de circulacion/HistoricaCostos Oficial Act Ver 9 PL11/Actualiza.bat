@@ -1,0 +1,1 @@
+copy Costos.srf Costos.xml

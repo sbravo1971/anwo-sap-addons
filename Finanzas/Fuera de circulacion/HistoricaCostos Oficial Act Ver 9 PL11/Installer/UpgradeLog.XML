@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="Installer">
+</Property><Property Name="Archivo de la solución" Value="C:\Desarrollo ANWO\CtaCteProrroga\Installer\Installer.sln">
+</Property><Property Name="Date" Value="martes, 26 de febrero de 2008">
+</Property><Property Name="Time" Value="16:00">
+</Property></Properties><Event ErrorLevel="0" Project="Installer" Source="Installer.csproj" Description="Proyecto convertido correctamente">
+</Event><Event ErrorLevel="3" Project="Installer" Source="Installer.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="Installer.sln" Description="La solución se convirtió correctamente">
+</Event><Event ErrorLevel="3" Project="" Source="Installer.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Installer.csproj" Description="Búsqueda completa: no es necesario actualizar los archivos de proyecto.">
+</Event></UpgradeLog>

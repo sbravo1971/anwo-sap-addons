@@ -1,0 +1,15 @@
+copy FormP.srf FormP.xml
+copy Form01.srf Form01.xml
+copy Form02.srf Form02.xml
+copy Form03.srf Form03.xml
+copy Form04.srf Form04.xml
+copy Form05.srf Form05.xml
+copy Form06.srf Form06.xml
+copy Form07.srf Form07.xml
+copy Form09.srf Form09.xml
+copy Form00.srf Form00.xml
+copy Form10.srf Form10.xml
+copy Form11.srf Form11.xml
+copy Form12.srf Form12.xml
+copy Form13.srf Form13.xml
+copy Form14.srf Form14.xml

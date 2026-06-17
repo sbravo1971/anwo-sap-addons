@@ -1,0 +1,1 @@
+copy SaldoBodega.srf SaldoBodega.xml

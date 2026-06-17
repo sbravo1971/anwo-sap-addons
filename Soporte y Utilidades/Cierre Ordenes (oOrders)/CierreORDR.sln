@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CierreORDR", "CierreORDR.csproj", "{C876DA13-AD09-43A7-A44D-62298CF3458D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{C6817555-3F73-48C1-BFC6-0F91A76644F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CAPADATOS", "..\CAPADATOS\CAPADATOS.csproj", "{95DE66CA-E2ED-4BBD-8709-F838F73F271D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C876DA13-AD09-43A7-A44D-62298CF3458D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C876DA13-AD09-43A7-A44D-62298CF3458D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C876DA13-AD09-43A7-A44D-62298CF3458D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C876DA13-AD09-43A7-A44D-62298CF3458D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95DE66CA-E2ED-4BBD-8709-F838F73F271D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95DE66CA-E2ED-4BBD-8709-F838F73F271D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95DE66CA-E2ED-4BBD-8709-F838F73F271D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95DE66CA-E2ED-4BBD-8709-F838F73F271D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

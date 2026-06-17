@@ -1,0 +1,1 @@
+copy CostoP.srf CostoP.xml

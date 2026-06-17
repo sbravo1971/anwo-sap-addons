@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="Installer">
+</Property><Property Name="Solution File" Value="C:\Programas\Installer\Installer.sln">
+</Property><Property Name="Date" Value="lunes, 30 de enero de 2012">
+</Property><Property Name="Time" Value="18:08">
+</Property><Property Name="Log Number" Value="2">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="Installer.sln" Description="File successfully backed up as C:\Programas\Installer\Backup\Installer.sln">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Installer.csproj" Description="Project file successfully backed up as C:\Programas\Installer\Backup\Installer.csproj">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Installer.csproj.user" Description="Project user file successfully backed up as C:\Programas\Installer\Backup\Installer.csproj.user">
+</Event><Event ErrorLevel="0" Project="Installer" Source="AssemblyInfo.cs" Description="File successfully backed up as C:\Programas\Installer\Backup\AssemblyInfo.cs">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Business\Configuration.cs" Description="File successfully backed up as C:\Programas\Installer\Backup\Business\Configuration.cs">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Business\ExtractFileController.cs" Description="File successfully backed up as C:\Programas\Installer\Backup\Business\ExtractFileController.cs">
+</Event><Event ErrorLevel="0" Project="Installer" Source="frmInstall.cs" Description="File successfully backed up as C:\Programas\Installer\Backup\frmInstall.cs">
+</Event><Event ErrorLevel="0" Project="Installer" Source="frmInstall.resx" Description="File successfully backed up as C:\Programas\Installer\Backup\frmInstall.resx">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Interop.MODI.dll" Description="File successfully backed up as C:\Programas\Installer\Backup\Interop.MODI.dll">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Interop.SBOPreviewX.dll" Description="File successfully backed up as C:\Programas\Installer\Backup\Interop.SBOPreviewX.dll">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Interop.VBIDE.dll" Description="File successfully backed up as C:\Programas\Installer\Backup\Interop.VBIDE.dll">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Interop.SAPbobsCOM.dll" Description="File successfully backed up as C:\Programas\Installer\Backup\Interop.SAPbobsCOM.dll">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Interop.SAPbouiCOM.dll" Description="File successfully backed up as C:\Programas\Installer\Backup\Interop.SAPbouiCOM.dll">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Impresion.xml" Description="File successfully backed up as C:\Programas\Installer\Backup\Impresion.xml">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Prorroga.xml" Description="File successfully backed up as C:\Programas\Installer\Backup\Prorroga.xml">
+</Event><Event ErrorLevel="0" Project="Installer" Source="UpgradeLog.XML" Description="File successfully backed up as C:\Programas\Installer\Backup\UpgradeLog.XML">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Prorrogas.exe" Description="File successfully backed up as C:\Programas\Installer\Backup\Prorrogas.exe">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Prorrogas.pdb" Description="File successfully backed up as C:\Programas\Installer\Backup\Prorrogas.pdb">
+</Event><Event ErrorLevel="1" Project="Installer" Source="Installer.csproj" Description="Your project is targeting .NET Framework 2.0 or 3.0. If your project uses assemblies requiring a newer .NET Framework, your project will fail to build. You can change the .NET Framework version by clicking Properties on the project menu and then selecting a new version in the '.NET Framework' dropdown box. (In Visual Basic, this is located on the Compile tab by clicking the 'Advanced Compiler Options...' button.)">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Installer.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Installer" Source="Installer.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="Installer.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="Installer.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Installer" Source="Installer.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>
